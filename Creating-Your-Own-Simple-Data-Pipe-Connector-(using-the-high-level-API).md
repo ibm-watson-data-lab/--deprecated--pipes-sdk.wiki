@@ -29,7 +29,7 @@ The instructions for setting up the Simple Data Pipe development environment can
 
 ##### Add a Connector to Simple Data Pipe
 
-The first step is to add a new connector JavaScript file which extends the [connectorExt.js](https://github.com/ibm-cds-labs/pipes-sdk/blob/master/lib/connectors/connectorExt.js) and uses the [pipes-sdk](https://github.com/ibm-cds-labs/pipes-sdk).
+The first step is to add a new connector JavaScript file which uses the [pipes-sdk](https://github.com/ibm-cds-labs/pipes-sdk) and extends the [connectorExt.js](https://github.com/ibm-cds-labs/pipes-sdk/blob/master/lib/connectors/connectorExt.js).
 
 1. Create a new directory (e.g., _pipes.connector.sugarcrm_) for your connector
 2. Create a __lib__ directory inside the connector directory created in step 1
@@ -559,4 +559,4 @@ Depending on the number of tables and records being copied the pipe run may take
 
 The resulting connector and complete files from this tutorial can be found in the [connector-pipes-sdk branch](https://github.com/ibm-cds-labs/pipes.connector.sugarcrm/tree/connector-pipes-sdk) of the SugarCRM connector GitHub repo.  
 
-Also, see the [Simple Data Pipe GitHub repo](https://github.com/ibm-cds-labs/pipes) for additional information and resources.  
+See the [Simple Data Pipe GitHub repo](https://github.com/ibm-cds-labs/pipes) for additional information and resources, as well as, the [Simple Data Pipe landing page](https://developer.ibm.com/clouddataservices/simple-data-pipe).
