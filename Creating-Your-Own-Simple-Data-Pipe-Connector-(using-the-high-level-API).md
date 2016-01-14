@@ -1,4 +1,13 @@
-This tutorial will step through how to create a connector for your data source using the pipes-sdk high-level API. It uses SugarCRM 6.5 as the data source; however, the same general principle applies to other data sources which support OAuth and provide a REST API for access.
+### Introduction
+
+The [Simple Data Pipe](https://developer.ibm.com/clouddataservices/simple-data-pipe/) example application includes connectors for multiple data sources as well as the ability to implement your own connector. For creating your own connector, the data pipe provides two approaches:
+
+*  The **advanced approach** (extending [connector.js](https://github.com/ibm-cds-labs/pipes-sdk/blob/master/lib/connectors/connector.js)) requires you to handle the authentication and to configure all the steps of the pipe run (i.e., fetch data from source, copy data into Cloudant, etc).
+* The **simplified approach** (extending [connectorExt.js](https://github.com/ibm-cds-labs/pipes-sdk/blob/master/lib/connectors/connectorExt.js)) handles the latter half of the pipe run for you and only requires you to handle the authentication and fetching of records from the data source.
+
+In addition, the Simple Data Pipe includes two sample connectors ([SampleConnector](https://github.com/ibm-cds-labs/pipes/tree/master/connector_templates/SampleConnector) and [SampleConnector2](https://github.com/ibm-cds-labs/pipes/tree/master/connector_templates/SampleConnector2)), which you can use as templates for building your own.
+
+This tutorial will step through how to create a connector for your data source using our **simplified approach**. It uses SugarCRM 6.5 as the data source; however, the same general principle applies to other data sources which support OAuth and provide a REST API for access.
 
 ### Pre-requisites
 
