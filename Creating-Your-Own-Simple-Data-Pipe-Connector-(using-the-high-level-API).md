@@ -29,14 +29,14 @@ The instructions for setting up the Simple Data Pipe development environment can
 
 ##### Add a Connector to Simple Data Pipe
 
-The first step is to add a new connector JavaScript file which extends the [connectorExt.js](https://github.com/ibm-cds-labs/pipes/blob/master/server/connectors/connectorExt.js) and uses the [pipes-sdk](https://github.com/ibm-cds-labs/pipes-sdk).
+The first step is to add a new connector JavaScript file which extends the [connectorExt.js](https://github.com/ibm-cds-labs/pipes-sdk/blob/master/lib/connectors/connectorExt.js) and uses the [pipes-sdk](https://github.com/ibm-cds-labs/pipes-sdk).
 
 1. Create a new directory (e.g., _pipes.connector.sugarcrm_) for your connector
 2. Create a __lib__ directory inside the connector directory created in step 1
 3. Create an `index.js` file inside the __lib__ directory created in step 2
 4. To separate any boilerplate code from `index.js`, you can create a second JavaScript file (e.g., connectorUtil.js) for helper functions
 5. Edit the new `index.js`:
-  * Extend [connectorExt.js](https://github.com/ibm-cds-labs/pipes/blob/master/server/connectors/connectorExt.js) and call it, passing a unique ID and a label for your connector  
+  * Extend [connectorExt.js](https://github.com/ibm-cds-labs/pipes-sdk/blob/master/lib/connectors/connectorExt.js) and call it, passing a unique ID and a label for your connector  
 7. Edit  `index.js` and add the functions to override. Your connector will need to override a few basic functions:
   * `getTablePrefix` - returns your connector's prefix to be prepended to table names created when copying into Cloudant
   * `connectDataSource` - initiates the OAuth protocol (getting a Request token and authorizing the token)
@@ -546,7 +546,7 @@ In addition using the `logger`, which is passed into `doConnectStep` and `fetchR
 
 * Check for errors in development environment console
 * Confirm the correct data source API is being called with appropriate parameters
-* Hard coding the tables list (see the [SampleConnector2](https://github.com/ibm-cds-labs/pipes/tree/master/connector_templates/SampleConnector2) example) to confirm rest of the connector code is working properly 
+* Hard code the tables list (see the [SampleConnector2](https://github.com/ibm-cds-labs/pipes/tree/master/connector_templates/SampleConnector2) example) to confirm rest of the connector code is working properly 
 
 ##### Pipe run appears to be inactive  
 
