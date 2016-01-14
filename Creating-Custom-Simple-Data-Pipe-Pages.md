@@ -214,4 +214,4 @@ Console logging messages that appear in the development environment can be added
 
 The resulting connector and complete files from this tutorial can be found in the [connector-pipes-sdk-custom-page branch](https://github.com/ibm-cds-labs/pipes.connector.sugarcrm/tree/connector-pipes-sdk-custom-page) of the SugarCRM connector GitHub repo.  
 
-Also, see the [Simple Data Pipe GitHub repo](https://github.com/ibm-cds-labs/pipes) for additional information and resources.  
+See the [Simple Data Pipe GitHub repo](https://github.com/ibm-cds-labs/pipes), the [pipes-sdk GitHub repo](https://github.com/ibm-cds-labs/pipes-sdk), and the [Simple Data Pipe landing page](https://developer.ibm.com/clouddataservices/simple-data-pipe) for additional information and resources.  
