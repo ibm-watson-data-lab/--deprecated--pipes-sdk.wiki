@@ -1,10 +1,4 @@
-### Introduction
-
-When creating a [Simple Data Pipe](https://developer.ibm.com/clouddataservices/simple-data-pipe/) Connector, it is possible to replace the default connector pages (i.e., Connect, Pick Tables, etc.) with customized versions.
-
-This tutorial will guide you through making and using a custom Connect page. The same steps can apply for creating custom versions of other pages. It will use the SugarCRM connector created in an earlier [tutorial](https://github.com/ibm-cds-labs/pipes-sdk/wiki/Creating-Your-Own-Simple-Data-Pipe-Connector-%28using-the-high-level-API%29).
-
-The SugarCRM connector originally created had the SugarCRM server URL hard coded in the `connectorUtil.js`. For this tutorial, a custom Connect page will be created which allows for the SugarCRM server url to be entered in the Connect page.
+This tutorial will step through how to create a connector for your data source using the pipes-sdk high-level API. It uses SugarCRM 6.5 as the data source; however, the same general principle applies to other data sources which support OAuth and provide a REST API for access.
 
 ### Pre-requisites
 
