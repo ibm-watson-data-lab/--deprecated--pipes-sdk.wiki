@@ -568,4 +568,4 @@ Depending on the number of tables and records being copied the pipe run may take
 
 The resulting connector and complete files from this tutorial can be found in the [connector-pipes-sdk branch](https://github.com/ibm-cds-labs/pipes.connector.sugarcrm/tree/connector-pipes-sdk) of the SugarCRM connector GitHub repo.  
 
-See the [Simple Data Pipe GitHub repo](https://github.com/ibm-cds-labs/pipes) for additional information and resources, as well as, the [Simple Data Pipe landing page](https://developer.ibm.com/clouddataservices/simple-data-pipe).
+See the [Simple Data Pipe GitHub repo](https://github.com/ibm-cds-labs/pipes), the [pipes-sdk GitHub repo](https://github.com/ibm-cds-labs/pipes-sdk), and the [Simple Data Pipe landing page](https://developer.ibm.com/clouddataservices/simple-data-pipe) for additional information and resources.
