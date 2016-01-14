@@ -133,7 +133,7 @@ The connector's JavaScript files should be updated accordingly:
 The Connect page will now show the updated template and the connector will make use of new site url field!
 
 ###### Simple Data Pipe's Connect page:
-![Connect page] (pipesconnectpage.png)
+![Connect page] (https://github.com/ibm-cds-labs/pipes.connector.sugarcrm/blob/master/resources/pipesconnectpage.png)
 
 ### Guidelines
 
