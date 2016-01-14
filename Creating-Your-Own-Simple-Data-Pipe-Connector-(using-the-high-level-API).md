@@ -1,6 +1,4 @@
-# Creating Your Own Simple Data Pipe Connector (using the pipes-sdk high-level API)
-
-This tutorial will step through how to create a connector for your data source using the pipes-sdk. It uses SugarCRM 6.5 as the data source; however, the same general principle applies to other data sources which support OAuth and provide a REST API for access.
+This tutorial will step through how to create a connector for your data source using the pipes-sdk high-level API. It uses SugarCRM 6.5 as the data source; however, the same general principle applies to other data sources which support OAuth and provide a REST API for access.
 
 ### Pre-requisites
 
