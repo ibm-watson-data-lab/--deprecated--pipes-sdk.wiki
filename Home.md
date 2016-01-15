@@ -8,6 +8,7 @@ The [Simple Data Pipe](https://developer.ibm.com/clouddataservices/simple-data-p
 ### Resources
 
 * [Simple Data Pipe](https://developer.ibm.com/clouddataservices/simple-data-pipe/)
+* [Setting up a development environment for Simple Data Pipe](https://github.com/ibm-cds-labs/pipes/wiki/Instructions-for-setting-up-a-local-dev-environment-for-Simple-Data-Pipe)
 * [Implementing a new connector using the high-level API](https://developer.ibm.com/clouddataservices/create-your-own-cloud-etl-connector-easy/)
 * [Implementing a new connector using the low-level API](https://developer.ibm.com/clouddataservices/create-your-own-cloud-etl-connector-advanced/)
 * [Installing a connector](https://github.com/ibm-cds-labs/pipes/wiki/Installing-a-Simple-Data-Pipe-Connector)
