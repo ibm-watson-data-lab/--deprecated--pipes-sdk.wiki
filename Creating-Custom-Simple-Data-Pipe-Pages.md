@@ -192,10 +192,6 @@ To add custom JavaScript:
 
 ### Troubleshooting
 
-##### Logging 
- 
-Console logging messages that appear in the development environment can be added using `console.log()`
-
 ##### Custom template not being displayed
 
 * Check browser for JavaScript errors
